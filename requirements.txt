@@ -1,0 +1,5 @@
+streamlit
+spacy
+networkx
+matplotlib
+pandas
